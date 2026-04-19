@@ -1,0 +1,22 @@
+# 依赖与构建产物（含子项目）
+node_modules/
+dist/
+dist-ssr/
+
+# 环境与本机
+.env
+.env.*
+*.local
+
+# 日志
+logs/
+*.log
+npm-debug.log*
+
+# 系统与编辑器
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.cursor/

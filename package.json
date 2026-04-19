@@ -1,0 +1,11 @@
+{
+  "name": "monster-travel-2026-mvp",
+  "private": true,
+  "description": "根目录代理脚本：实际应用在 Codes/monster-travel-react",
+  "scripts": {
+    "dev": "npm --prefix Codes/monster-travel-react run dev",
+    "build": "npm --prefix Codes/monster-travel-react run build",
+    "lint": "npm --prefix Codes/monster-travel-react run lint",
+    "preview": "npm --prefix Codes/monster-travel-react run preview"
+  }
+}
