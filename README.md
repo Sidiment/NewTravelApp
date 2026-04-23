@@ -48,13 +48,16 @@ Codes/
     More/
       Contacts/
 
-Sources/
-  MapData/
-    Chengdu/
-      Zones/
-        Wenshu/
-          POI/
-          REC/
+Assets/
+  Chengdu/
+    csv/
+      chengdu-1st.csv
+      chengdu-2nd.csv
+      chengdu-2nd-detail.csv
+    photo/
+      level1/
+      level2/
+      level3/
 ```
 
 ## 结构说明（对应本轮修正）
@@ -73,7 +76,7 @@ Sources/
 ## 维护约定
 
 - 任何地图功能目录变更，优先在 `Codes/App/Map` 内完成，不再分散新增平级菜单根目录。
-- 任何内容数据变更，统一进入 `Sources/MapData`，不要混入 `Codes`。
+- 任何内容数据与素材变更，统一进入 `Assets/Chengdu`（`csv` + `photo`），不要混入 `Codes`。
 
 ## 前端构建（React）
 

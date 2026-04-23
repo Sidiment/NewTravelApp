@@ -80,7 +80,7 @@ type POIItem = {
 
 - 当前 Figma 里 POI 图标多为切图资源，先按“资源驱动”渲染，不先做复杂分类。
 - 对 `Single` 与 `Cluster` 保持同构渲染接口，只在 `count` 与轮播行为上分支。
-- `Vibe_Popup` 当前可先实现骨架（标题、tags、一句话、GO 按钮），内容字段后续从 `Sources/MapData` 接入。
+- `Vibe_Popup` 当前可先实现骨架（标题、tags、一句话、GO 按钮），内容字段后续从 `Assets/Chengdu/csv` 接入。
 
 ## Next Step
 
