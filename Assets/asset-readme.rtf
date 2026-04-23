@@ -1,0 +1,65 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf2 Asset Folder Naming Rules (Chengdu)\par
+\par
+1) Root Structure\par
+Assets/Chengdu/\par
+  - csv/\par
+    - chengdu-1st.csv\par
+    - chengdu-2nd.csv\par
+    - chengdu-2nd-detail.csv\par
+  - photo/\par
+\par
+2) Zone Folder Rule (under photo/)\par
+Format: <zoneIndex>-<zoneSlug>\par
+Examples:\par
+  - 1-kuanzhai\par
+  - 1-peoplepark\par
+  - 2-tianfusquare\par
+  - 3-wenshu\par
+\par
+3) POI Folder Rule (under zone folder)\par
+Format: <poiSlug> (lowercase, no spaces, no hyphen)\par
+Examples:\par
+  - wenshumonastery\par
+  - niangniangtemple\par
+  - dongzikoucoldnoodle\par
+  - heeggpancake\par
+\par
+4) Files Inside POI Folder\par
+4.1 Intro images\par
+Path: <poiSlug>/intro/<n>.jpg\par
+Rule: n starts from 1 and increments (1.jpg, 2.jpg, ...)\par
+\par
+4.2 Detail images\par
+Path: <poiSlug>/detail/<poiNo>-<detailCode>.jpg\par
+Examples:\par
+  - 1-bbc.jpg\par
+  - 4-npl.jpg\par
+  - 6-qkl.jpg\par
+\par
+4.3 POI placeholder icon\par
+Path: <poiSlug>/<poiSlug>_poi_placeholder.png\par
+Examples:\par
+  - wenshumonastery/wenshumonastery_poi_placeholder.png\par
+  - gongtingpastry/gongtingpastry_poi_placeholder.png\par
+\par
+5) Zone-level placeholder (optional)\par
+Path: <zoneFolder>/<zoneSlug>_poi_placeholder.png\par
+Example:\par
+  - 3-wenshu/wenshu_poi_placeholder.png\par
+\par
+6) Naming Constraints\par
+  - Use lowercase English only (a-z, 0-9).\par
+  - Do not use spaces.\par
+  - Keep slug stable once published (do not rename casually).\par
+  - CSV field "\u23637 \u31034 \u22270 \u29255 \u20301 \u32622 " must match actual path under Assets/Chengdu/photo.\par
+\par
+7) Legacy Cleanup Note\par
+Folders level1 / level2 / level3 are deprecated and should not be used anymore.\par
+}
